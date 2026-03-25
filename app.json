@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Parking Assistant Prototype",
+    "slug": "parking-assistant-prototype",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
